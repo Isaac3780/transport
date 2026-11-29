@@ -152,6 +152,20 @@ p {
   font-size: 1.1rem;
 }
 
+.logo-icon.logo-strips {
+  width: 56px;
+  height: auto;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.logo-icon.logo-strips img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 8px rgba(201, 162, 39, .35));
+}
+
 .logo-text {
   line-height: 1.2;
 }
